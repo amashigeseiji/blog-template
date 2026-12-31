@@ -1,0 +1,26 @@
+<script type="ssg">
+if (!variables.index) {
+  return ''
+}
+if (variables.published === '1970-01-01') {
+  return ''
+}
+const template = `
+<div class="container">
+  <ul class="prevNext">
+    <li class="prevNext__prev">{{__prev}}</li>
+    <li class="prevNext__next">{{__next}}</li>
+  </ul>
+</div>
+`
+
+const current = helper.indexedItems().find(v => v.name === variables.name)
+if (!current.next && !current.prev) return ''
+variables.__prev = current.prev
+  ? `<a href="${current.prev.url}">${current.prev.title}</a>`
+  : ''
+variables.__next = current.next
+  ? `<a href="${current.next.url}">${current.next.title}</a>`
+  : ''
+return template
+</script>

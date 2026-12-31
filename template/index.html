@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ja">
+{include('template/head.html')}
+<body>
+  <header class="container">
+    <h1><a href="{{RELATIVE_PATH}}/">{{SITE_NAME}}</a></h1>
+  </header>
+  <main class="container">
+    {{MARKDOWN}}
+  </main>
+
+  {include('template/footer.html')}
+</body>
+</html>

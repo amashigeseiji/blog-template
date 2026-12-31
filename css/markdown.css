@@ -1,0 +1,43 @@
+blockquote {
+  padding: 3px 20px 3px 20px;
+  margin: 0 10px;
+  border-left: 2px solid #ccc;
+  background: #e3e8f57a;
+}
+blockquote p {
+  color: #174856;
+  line-height: 1.6;
+  padding: 0 30px;
+}
+table, td, th {
+  border: 0.5px solid #bbb;
+  border-spacing: 0;
+  border-collapse: collapse;
+}
+td, th {
+  padding: 3px 5px;
+  font-size: .7rem;
+  background: #eee;
+}
+th {
+  background: #767676;
+  color: #efefef;
+}
+td ul {
+  padding: 0 0 0 10px;
+}
+em {
+  font-style: italic;
+  font-weight: 600;
+}
+pre {
+  white-space: pre-wrap;
+  background: #333;
+  color: #fff;
+  padding: 10px;
+}
+@media screen and (max-width: 600px) {
+  blockquote p {
+    padding: 0;
+  }
+}

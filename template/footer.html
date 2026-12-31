@@ -1,0 +1,14 @@
+{if editor_enable}
+<div class="container">
+  <a href="/editor?md={{name}}.{{__filetype}}" data-turbolink="disable">編集する</a>
+</div>
+{/if}
+<footer class="container">
+  <ul>
+    <li><a href="{{RELATIVE_PATH}}/about" rel="me">about</a></li>
+    <li><a href="{{RELATIVE_PATH}}/privacy_policy">プライバシーポリシー</a></li>
+  </ul>
+</footer>
+<script>
+  {include('template/turbolink.js')}
+</script>

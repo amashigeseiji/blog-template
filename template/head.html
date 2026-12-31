@@ -1,0 +1,31 @@
+<head prefix="og: http://ogp.me/ns#">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {if name == 'index'}
+  <title>{{SITE_NAME}}</title>
+  <meta property="og:type" content="website">
+  {else}
+  <title>{{TITLE}} | {{SITE_NAME}}</title>
+  <meta property="og:type" content="article">
+  {/if}
+  <link rel="author" href="http://www.hatena.ne.jp/tenjuu/" />
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="{{URL_BASE}}/rss.xml">
+  <link rel="me" href="https://hollo.tenjuu.net/@tenjuu99">
+  <link rel="me" href="https://space-nobi.net">
+  {if noindex}
+  <meta name="robots" content="noindex" />
+  {/if}
+  <link rel="canonical" href="{{FULL_URL}}">
+  <meta property="og:url" content="{{FULL_URL}}">
+  <meta property="og:title" content="{{TITLE}}">
+  {if og_image}
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  {/if}
+  <meta property="og:description" content="{{OG_DESCRIPTION}}">
+  <meta property="og:site_name" content="{{SITE_NAME}}">
+  <meta name="description" content="{{DESCRIPTION}}">
+  {if gtag_id}
+  {include('template/gtag.html')}
+  {/if}
+  {include('template/css.html')}
+</head>
