@@ -1,3 +1,4 @@
 {
-  "helper": "index.js"
+  "helper": "index.js",
+  "packages": "turbolink"
 }
